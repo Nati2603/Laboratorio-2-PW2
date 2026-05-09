@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solid</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container-fluid">
+                <ul class="nav">
+                    <li><a th:href="@{/s}">S</a></li>
+                    <li><a th:href="@{/o}">O</a></li>
+                    <li><a th:href="@{/l}">L</a></li>
+                    <li><a th:href="@{/i}">I</a></li>
+                    <li><a th:href="@{/d}">D</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div th:switch="${principle}">
+        <div th:case="'s'">
+            <h1>Single Responsability Principle</h1>
+            <p>Responsabilidad única. Es un módulo que debe tener una única razón para cambiar.</p>
+        </div>
+
+        <div th:case="'o'">
+            <h1>Open-Closed Principle</h1>
+            <p>Abierto-Cerrado. Un módulo debe estar abierto pero cerrado a la modificación.</p>
+        </div>
+
+        <div th:case="'l'">
+            <h1>Liskov Substitution Principle</h1>
+            <p>Sustitución de Liskov. Las clases derivadas deben poder sustituir a sus clases base sin alterar el comportamiento del programa</p>
+        </div>
+
+        <div th:case="'i'">
+            <h1>Interface Segretation Principle</h1>
+            <p>Segregación de interfaces. Es mejor tener interfaces específicas para cada propósito que una sola interfaz de propósito general.</p>
+        </div>
+
+        <div th:case="'d'">
+            <h1>Dependency Inversion Principle</h1>
+            <p>Inversión de dependencias. Los módulos de alto nivel no deben depender de los de bajo nivel, deben depender de interfaces.</p>
+        </div>
+    </div>
+</body>
+</html>
